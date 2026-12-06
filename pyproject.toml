@@ -1,0 +1,25 @@
+[project]
+name = "ai-news-aggregator-project"
+version = "0.1.0"
+description = "AI-powered news aggregator"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "docling>=2.154.0",
+    "feedparser>=6.0.14",
+    "google-genai>=3.7.0",
+    "markdown>=3.11.4",
+    "openai>=3.19.2",
+    "psycopg2-binary>=2.9.13",
+    "psycopg[binary]>=3.3.9",
+    "python-dotenv>=1.2.3",
+    "requests>=2.34.2",
+    "sqlalchemy>=2.1.1",
+    "youtube-transcript-api>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.3.0",
+]
