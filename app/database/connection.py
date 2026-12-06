@@ -2,9 +2,9 @@ import os
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 from dotenv import load_dotenv
-from pathlib import Path
-env_path = Path(__file__).resolve().parent.parent / "example.env"
-load_dotenv(env_path)
+from dotenv import load_dotenv
+
+load_dotenv()
 
 def get_database_url() -> str:
     user = os.getenv("POSTGRES_USER", "postgres")

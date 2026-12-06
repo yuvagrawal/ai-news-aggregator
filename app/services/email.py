@@ -1,15 +1,12 @@
 import os
 import smtplib
 import html
-from pathlib import Path
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 from dotenv import load_dotenv
 import markdown
 
-# Load example.env from the parent app folder
-ENV_PATH = Path(__file__).resolve().parent.parent / "example.env"
-load_dotenv(dotenv_path=ENV_PATH)
+load_dotenv()
 
 MY_EMAIL = os.getenv("MY_EMAIL")
 APP_PASSWORD = os.getenv("APP_PASSWORD")
